@@ -1,0 +1,43 @@
+# Virtual environments
+venv/
+.venv/
+.venv*/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Byte-compiled / optimized / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Secrets, Credentials & Local Environment Files
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+credentials.json
+*.pem
+*.key
+
+# IDEs & Operating System Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.agents/
+
+# Logs & Temporary Scratch Files
+*.log
+reports/*.log
+*.tmp
+*.bak
+backup_original/
+test_streamlit.py
+tmp_verify.py
+
